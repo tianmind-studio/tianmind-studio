@@ -1,8 +1,17 @@
-# TianMind Studio · 天智工坊（编译现实）
+# 王鑫 · Junius Wang ｜ 编译现实创始人
 
-AI-assisted tools, local-first workflows, deployable demos, and verification-first delivery.
+我在云南昆明做企业 AI 应用和 AI 搜索优化（GEO）。我帮助团队把内部资料整理成能追溯出处的知识库，把重复工作接入 AI 智能体，也为企业和专业人士检查客户在 AI 搜索中能找到哪些准确资料。
 
-把模糊想法、业务流程和材料整理成可打开、可验证、可交付的工具、页面、自动化流程与公开文档。
+[王鑫的个人履历](https://xin.tianmind.com/about/) · [编译现实官网](https://bianyixianshi.com/) · [GEO 服务与实测](https://bianyixianshi.com/services/geo) · [项目咨询](https://xin.tianmind.com/contact/)
+
+TianMind Studio is my GitHub workspace for open-source tools, experiments and delivery guides.
+
+## Open-source contributions / 开源贡献
+
+我为 Omi 的 Windows 客户端提交了两项已合并的改动。点击链接可查看上游代码和评审记录。
+
+- [录音启动失败时修正会议状态 · Omi #10854](https://github.com/BasedHardware/omi/pull/10854)
+- [为屏幕文字识别结果补充结构化上下文 · Omi #12362](https://github.com/BasedHardware/omi/pull/12362)
 
 ## Focus / 方向
 
@@ -31,7 +40,8 @@ AI-assisted tools, local-first workflows, deployable demos, and verification-fir
 
 ## Contact
 
-- Website: [tianmind.com](https://tianmind.com)
+- 编译现实 · Business: [bianyixianshi.com](https://bianyixianshi.com/)
+- Web projects: [tianmind.com](https://tianmind.com/)
 - Email: [wx@tianmind.com](mailto:wx@tianmind.com)
 
 Public repositories contain public-safe examples and reusable tools only. Private client and runtime material is not published.
